@@ -5,5 +5,5 @@ Recommended :
 
 To install all the project dependencies, using the Command Prompt locate to the project file path and use the following command.
 
-`npm install`
+````npm install````
 
