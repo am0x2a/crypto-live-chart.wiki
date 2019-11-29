@@ -18,5 +18,8 @@ This will open the localhost:3000 on your default browser.
 To establish a connection to the MongoDB server you must run the following command in the IDE terminal.
 
 `cd ..BackEnd/server,js`
+
+To run the server : 
+
 `node server.js`
 
