@@ -5,5 +5,18 @@ Recommended :
 
 To install all the project dependencies, using the Command Prompt locate to the project file path and use the following command.
 
-````npm install````
+`npm install`
+
+# Deployment
+
+To run the project again using the command in the projects location use the following command.
+
+`npm start`
+
+This will open the localhost:3000 on your default browser.
+
+To establish a connection to the MongoDB server you must run the following command in the IDE terminal.
+
+`cd ..BackEnd/server,js`
+`node server.js`
 
