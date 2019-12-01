@@ -24,6 +24,6 @@ To run the server :
 `node server.js`
 
 # Start
-When the Web Page is deployed a Registration page will open allowing the user to create and account and saving their Username and Password to a database.
+** When the Web Page is deployed a Registration page will open allowing the user to create and account and saving their Username and Password to a database.
 
 
