@@ -32,3 +32,9 @@ To run the server :
 # Create a Purchase
 * When creating a purchase you must enter a value between 0-1, decimals are allowed and a BTC address is required.
 
+# Withdraw
+* Withdrawing a purchase displays a list of the current purchases that have been posted and pulled from the server. 
+
+# Update A User
+* The 'User' tab in the navbar will locate you to this option. You can only change the password and BTC address of a user.
+
