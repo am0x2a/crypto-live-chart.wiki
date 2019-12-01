@@ -26,4 +26,7 @@ To run the server :
 # Start
 * When the Web Page is deployed a Registration page will open allowing the user to create and account and saving their Username and Password to a database. *
 
+Market 
+* The market page displays the Top 100 currencies on the market. The API used is from coinlore and the data updates every 10 seconds. 
+
 
